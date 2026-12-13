@@ -2,23 +2,19 @@
 
 # uinaf/homebrew-tap
 
-Homebrew tap for uinaf CLI tools.
-
-## Install
+Install [slopwake](https://github.com/uinaf/slopwake) to keep your Mac awake while coding agents work.
 
 ```bash
-brew tap uinaf/tap
+brew install --cask uinaf/tap/slopwake
 ```
 
 ## Casks
 
-Each file in [`Casks/`](Casks/) is one cask:
-
-```bash
-brew install --cask slopwake
-```
-
-Each tool's own README covers binary and source installs.
+| Cask | Status |
+| --- | --- |
+| [slopwake](Casks/slopwake.rb) | [Install and use](https://github.com/uinaf/slopwake#readme) |
+| [slopguard](Casks/slopguard.rb) | Deprecated. See [slopcouncil](https://github.com/uinaf/ffss/tree/main/skills/slopcouncil) for code review. |
+| [slopshipper](Casks/slopshipper.rb) | Retired. See [slopcourier](https://github.com/uinaf/ffss/tree/main/skills/slopcourier) for pull request delivery. |
 
 ## Verification
 
