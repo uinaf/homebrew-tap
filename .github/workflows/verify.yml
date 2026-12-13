@@ -25,7 +25,7 @@ jobs:
       full: ${{ contains(fromJSON(steps.changes.outputs.changes), 'full') }}
     steps:
       - id: changes
-        uses: uinaf/.github/.github/actions/changes@2997e8f1e620674296bf32c95eb224ec07bc782e # v4.0.4
+        uses: uinaf/.github/.github/actions/changes@b86d0ba35c87568913ee4c4aa5a929c90b32979c # v4.0.5
         with:
           filters: |
             audit:
@@ -95,4 +95,4 @@ jobs:
 
       - name: Scan
         if: ${{ !cancelled() }}
-        uses: uinaf/.github/.github/actions/scan@2997e8f1e620674296bf32c95eb224ec07bc782e # v4.0.4
+        uses: uinaf/.github/.github/actions/scan@b86d0ba35c87568913ee4c4aa5a929c90b32979c # v4.0.5
