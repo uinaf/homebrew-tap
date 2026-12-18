@@ -13,8 +13,6 @@ brew install --cask uinaf/tap/slopwake
 | Cask | Status |
 | --- | --- |
 | [slopwake](Casks/slopwake.rb) | [Install and use](https://github.com/uinaf/slopwake#readme) |
-| [slopguard](Casks/slopguard.rb) | Deprecated. See [slopcouncil](https://github.com/uinaf/ffss/tree/main/skills/slopcouncil) for code review. |
-| [slopshipper](Casks/slopshipper.rb) | Retired. See [slopcourier](https://github.com/uinaf/ffss/tree/main/skills/slopcourier) for pull request delivery. |
 
 ## Verification
 
