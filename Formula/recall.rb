@@ -1,6 +1,8 @@
 class Recall < Formula
   desc "Find and cite local coding conversations"
   homepage "https://github.com/uinaf/recall"
+  url "https://github.com/uinaf/recall/releases/download/v0.2.0/recall-0.2.0-macos-arm64.tar.gz"
+  sha256 "7a4428a1a20847a02c3955cd339a60faf2e91a969169ae695ab362e4956bffb8"
   license "MIT"
 
   livecheck do
@@ -11,11 +13,6 @@ class Recall < Formula
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sequoia
-
-    on_arm do
-      url "https://github.com/uinaf/recall/releases/download/v0.2.0/recall-0.2.0-macos-arm64.tar.gz"
-      sha256 "7a4428a1a20847a02c3955cd339a60faf2e91a969169ae695ab362e4956bffb8"
-    end
   end
 
   on_linux do

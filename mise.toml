@@ -21,6 +21,7 @@ cd "$tap_path"
 tap="uinaf/${tap_path##*/homebrew-}"
 trap 'brew untrust --tap "$tap" >/dev/null 2>&1 || true; brew developer off >/dev/null 2>&1 || true; rm -rf -- "$tap_path"' EXIT
 brew trust --tap "$tap"
+brew readall --os=all --arch=all "$tap"
 brew style "$tap"
 brew audit --online --except=version --tap "$tap"
 find Formula Casks -type f -name '*.rb' -print | sort | while IFS= read -r path; do
@@ -54,6 +55,7 @@ cd "$tap_path"
 tap="uinaf/${tap_path##*/homebrew-}"
 trap 'brew untrust --tap "$tap" >/dev/null 2>&1 || true; brew developer off >/dev/null 2>&1 || true; rm -rf -- "$tap_path"' EXIT
 brew trust --tap "$tap"
+brew readall --os=all --arch=all "$tap"
 brew style "$tap"
 brew audit --online --except=version --changed
 git diff --name-only --diff-filter=ACMRT origin/HEAD...HEAD -- ':(glob)Formula/**/*.rb' ':(glob)Casks/**/*.rb' | sort | while IFS= read -r path; do
