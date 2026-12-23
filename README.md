@@ -7,10 +7,10 @@ brew install --cask uinaf/tap/slopwake
 brew install uinaf/tap/recall
 ```
 
-| Tool | What it does |
-| --- | --- |
-| [slopwake](https://github.com/uinaf/slopwake#readme) | Keeps your Mac awake while coding agents work. |
-| [recall](https://github.com/uinaf/recall#readme) | Finds what you told your coding agent, and what it answered. |
+| Tool | What it does | Runs on |
+| --- | --- | --- |
+| [slopwake](https://github.com/uinaf/slopwake#readme) | Keeps your Mac awake while coding agents work. | macOS 26 |
+| [recall](https://github.com/uinaf/recall#readme) | Finds what you told your coding agent, and what it answered. | macOS 15 on Apple silicon, Linux |
 
 ## Verification
 
