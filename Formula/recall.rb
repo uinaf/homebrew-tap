@@ -13,19 +13,19 @@ class Recall < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/uinaf/recall/releases/download/v0.1.2/recall-0.1.2-macos-arm64.tar.gz"
-      sha256 "970b73b84b096dec9acedd5b1b26e78a48cd47bfb5f6f055e6e3a9fee4c60423"
+      url "https://github.com/uinaf/recall/releases/download/v0.2.0/recall-0.2.0-macos-arm64.tar.gz"
+      sha256 "7a4428a1a20847a02c3955cd339a60faf2e91a969169ae695ab362e4956bffb8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uinaf/recall/releases/download/v0.1.2/recall-0.1.2-linux-arm64.tar.gz"
-      sha256 "1a4be1d764e8503466fc6712d34af78e991606c2c54a4561fe5250ef16934c8c"
+      url "https://github.com/uinaf/recall/releases/download/v0.2.0/recall-0.2.0-linux-arm64.tar.gz"
+      sha256 "5a1c97edb7feb972f883e776f71aa1b4510183d177b20a53367372b0e829ad80"
     end
     on_intel do
-      url "https://github.com/uinaf/recall/releases/download/v0.1.2/recall-0.1.2-linux-x64.tar.gz"
-      sha256 "e42b1fb58f58aeef6df77c2f45e0ee863a2d0bb875534dc0f971d3623c79696e"
+      url "https://github.com/uinaf/recall/releases/download/v0.2.0/recall-0.2.0-linux-x64.tar.gz"
+      sha256 "3de72e059b9d73aa640e3ab92c7c97a21eaebc6e1248fe876ed844bcc6af5350"
     end
   end
 
