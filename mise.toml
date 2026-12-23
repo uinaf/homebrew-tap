@@ -13,7 +13,8 @@ run = '''
 set -eu
 tap_parent="$(brew --repository)/Library/Taps/uinaf"
 mkdir -p "$tap_parent"
-tap_path="$(mktemp -d "$tap_parent/homebrew-verification-XXXXXX")"
+tap_path="$tap_parent/homebrew-verification-$$"
+mkdir "$tap_path"
 rsync -a --exclude=.git ./ "$tap_path/"
 cd "$tap_path"
 tap="uinaf/${tap_path##*/homebrew-}"
@@ -44,7 +45,8 @@ if [ -z "$(git diff --name-only --diff-filter=ACMRT origin/HEAD...HEAD -- ':(glo
 fi
 tap_parent="$(brew --repository)/Library/Taps/uinaf"
 mkdir -p "$tap_parent"
-tap_path="$(mktemp -d "$tap_parent/homebrew-verification-XXXXXX")"
+tap_path="$tap_parent/homebrew-verification-$$"
+mkdir "$tap_path"
 rsync -a ./ "$tap_path/"
 cd "$tap_path"
 tap="uinaf/${tap_path##*/homebrew-}"
