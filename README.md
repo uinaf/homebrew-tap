@@ -3,14 +3,17 @@
 # uinaf/homebrew-tap
 
 ```bash
+brew trust uinaf/tap
 brew install --cask uinaf/tap/slopwake
 brew install uinaf/tap/recall
+brew install uinaf/tap/git-ship
 ```
 
 | Tool | What it does | Runs on |
 | --- | --- | --- |
 | [slopwake](https://github.com/uinaf/slopwake#readme) | Keeps your Mac awake while coding agents work. | macOS 26 |
 | [recall](https://github.com/uinaf/recall#readme) | Finds what you told your coding agent, and what it answered. | macOS 15 on Apple silicon, Linux |
+| [git-ship](https://github.com/uinaf/git-ship#readme) | Watches your pull request and tells you when it needs you. | macOS 15 on Apple silicon, Linux |
 
 ## Verification
 
