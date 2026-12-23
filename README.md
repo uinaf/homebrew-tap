@@ -2,17 +2,15 @@
 
 # uinaf/homebrew-tap
 
-Install [slopwake](https://github.com/uinaf/slopwake) to keep your Mac awake while coding agents work.
-
 ```bash
 brew install --cask uinaf/tap/slopwake
+brew install uinaf/tap/recall
 ```
 
-## Casks
-
-| Cask | Status |
+| Tool | What it does |
 | --- | --- |
-| [slopwake](Casks/slopwake.rb) | [Install and use](https://github.com/uinaf/slopwake#readme) |
+| [slopwake](https://github.com/uinaf/slopwake#readme) | Keeps your Mac awake while coding agents work. |
+| [recall](https://github.com/uinaf/recall#readme) | Finds what you told your coding agent, and what it answered. |
 
 ## Verification
 
