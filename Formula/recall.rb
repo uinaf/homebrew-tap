@@ -1,8 +1,8 @@
 class Recall < Formula
   desc "Find and cite local coding conversations"
   homepage "https://github.com/uinaf/recall"
-  url "https://github.com/uinaf/recall/releases/download/v0.7.0/recall-0.7.0-macos-arm64.tar.gz"
-  sha256 "9e3681925c8360f157608ac3752934c9bbe6299d00b079af1c20bfbd9d5c6742"
+  url "https://github.com/uinaf/recall/releases/download/v0.7.1/recall-0.7.1-macos-arm64.tar.gz"
+  sha256 "d906964dc6853ff477873e1b1d9154cc413e326c64b0843525561c52f6d775c3"
   license "MIT"
 
   livecheck do
@@ -17,12 +17,12 @@ class Recall < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/uinaf/recall/releases/download/v0.7.0/recall-0.7.0-linux-arm64.tar.gz"
-      sha256 "3676cc49178bb20b626fbbdf7b74855a3ebca4329ca03f34aeb5142709b2c41a"
+      url "https://github.com/uinaf/recall/releases/download/v0.7.1/recall-0.7.1-linux-arm64.tar.gz"
+      sha256 "20c518c58edcc2fd0df331be326f1e430a522e500d127284347a9fe61e910c61"
     end
     on_intel do
-      url "https://github.com/uinaf/recall/releases/download/v0.7.0/recall-0.7.0-linux-x64.tar.gz"
-      sha256 "dafcd192f0c2f5f901e8b2dfe2f378f8f46868682107e79883c1e99a341e1709"
+      url "https://github.com/uinaf/recall/releases/download/v0.7.1/recall-0.7.1-linux-x64.tar.gz"
+      sha256 "18ce6c5c52093e8875779f22368332178bab7edebbf6b1b7037b05c978cb9372"
     end
   end
 
