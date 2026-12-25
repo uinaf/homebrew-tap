@@ -1,5 +1,5 @@
 [tools]
-actionlint = "1.7.12"
+"github:jdx/arbitre" = "3.1.0"
 "pipx:zizmor" = "1.33.1"
 
 [env]
@@ -75,7 +75,7 @@ done
 description = "Verify GitHub Actions"
 sources = [".github/**", "mise.toml"]
 run = '''
-actionlint
+arbitre
 zizmor .github/workflows
 '''
 

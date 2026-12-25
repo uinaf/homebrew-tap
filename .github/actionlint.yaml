@@ -1,4 +1,4 @@
 self-hosted-runner:
-  # GitHub-hosted labels newer than actionlint 1.7.12; drop once a release knows them.
+  # `brew audit` runs its own actionlint, which reads this file and does not know this label.
   labels:
     - ubuntu-26.04
