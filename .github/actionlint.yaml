@@ -1,0 +1,4 @@
+self-hosted-runner:
+  # `brew audit` runs its own actionlint, which reads this file and does not know this label.
+  labels:
+    - ubuntu-26.04
