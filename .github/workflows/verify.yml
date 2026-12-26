@@ -25,7 +25,7 @@ jobs:
       full: ${{ contains(fromJSON(steps.changes.outputs.changes), 'full') }}
     steps:
       - id: changes
-        uses: uinaf/.github/.github/actions/changes@64b057e547be8bcbdd617144bf24bb1b199055b3 # v4.4.0
+        uses: uinaf/.github/.github/actions/changes@5f4268347199c4c553f02de23af21d7cebd6355d # v4.14.1
         with:
           filters: |
             audit:
@@ -52,7 +52,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      - uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
         with:
           install: false
 
@@ -97,4 +97,4 @@ jobs:
 
       - name: Scan
         if: ${{ !cancelled() }}
-        uses: uinaf/.github/.github/actions/scan@b1d7cc97216b9a82a340a63c0d33792ccd8108db # v4.5.0
+        uses: uinaf/.github/.github/actions/scan@5f4268347199c4c553f02de23af21d7cebd6355d # v4.14.1
