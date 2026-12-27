@@ -17,6 +17,9 @@ brew install uinaf/tap/git-ship
 | [recall](https://github.com/uinaf/recall#readme) | Finds what you told your coding agent, and what it answered. | macOS 15 on Apple silicon, Linux |
 | [git-ship](https://github.com/uinaf/git-ship#readme) | Watches your pull request and tells you when it needs you. | macOS 15 on Apple silicon, Linux |
 
+Stable Hex conflicts with `hex@beta`. Remove it first with
+`brew uninstall --cask anomalyco/tap/hex` (or `anomaly-hex`).
+
 ## Verification
 
 ```bash
