@@ -1,6 +1,6 @@
 cask "slopwake" do
-  version "1.4.0"
-  sha256 "489a202b8f1cdc49ccfa3999068c62961b66c214b4062b50b180719a7fc017b7"
+  version "1.4.1"
+  sha256 "6254d5d4aa7951c5217b605c1a488bfe7a3d28ee058451d34d3491a5a43cdc94"
 
   url "https://github.com/uinaf/slopwake/releases/download/v#{version}/slopwake-#{version}-macos-universal.zip"
   name "slopwake"
