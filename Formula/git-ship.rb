@@ -1,8 +1,8 @@
 class GitShip < Formula
   desc "Plan how a change can land on GitHub or GitLab, then watch it"
   homepage "https://github.com/uinaf/git-ship"
-  url "https://github.com/uinaf/git-ship/releases/download/v0.4.3/git-ship-0.4.3-macos-arm64.tar.gz"
-  sha256 "737b696799317b69bfb2920f15cb1b6ea6648191171a6c32e198d438416f91a7"
+  url "https://github.com/uinaf/git-ship/releases/download/v0.4.4/git-ship-0.4.4-macos-arm64.tar.gz"
+  sha256 "9d73ea6978bb86e77250ed9db57b50f73b9dfc9edbe45bb2ff3d5bd52a817abd"
   license "MIT"
 
   livecheck do
@@ -17,12 +17,12 @@ class GitShip < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/uinaf/git-ship/releases/download/v0.4.3/git-ship-0.4.3-linux-arm64.tar.gz"
-      sha256 "97383920e5c9069f03bbe500100dab4126c91bd8ab523a4e7b784553b4b7554a"
+      url "https://github.com/uinaf/git-ship/releases/download/v0.4.4/git-ship-0.4.4-linux-arm64.tar.gz"
+      sha256 "5549f517470f92851c51dd162e05f84b94716825634148362189bbbb9024360c"
     end
     on_intel do
-      url "https://github.com/uinaf/git-ship/releases/download/v0.4.3/git-ship-0.4.3-linux-x86_64.tar.gz"
-      sha256 "57a404d73a0bdda1fb94bb3e837fa8af5ebc2a74fb9f9b02e87a0f7eefc5ee74"
+      url "https://github.com/uinaf/git-ship/releases/download/v0.4.4/git-ship-0.4.4-linux-x86_64.tar.gz"
+      sha256 "fa6ba7ee215ac64c1e5bb2ac22a8676b7c456566ea46cb906ed594a0fc9a25e2"
     end
   end
 
