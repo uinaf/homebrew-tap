@@ -36,5 +36,6 @@ mise run verify
 mise run --force verify
 ```
 
-The default command reuses cached Homebrew audit and workflow-check results.
+The default command reuses cached Homebrew audit results. Pull requests also
+check the workflows.
 Use the forced form after deletions, renames, untracked files, or broad changes.
