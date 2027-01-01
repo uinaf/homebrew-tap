@@ -4,7 +4,6 @@ on:
   pull_request:
   push:
     branches:
-      - main
       - 'homebrew-candidate/**'
   workflow_dispatch:
 
@@ -15,31 +14,9 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  changes:
-    runs-on: ubuntu-26.04
-    timeout-minutes: 5
-    permissions:
-      contents: read
-      pull-requests: read
-    outputs:
-      audit: ${{ contains(fromJSON(steps.changes.outputs.changes), 'audit') }}
-      full: ${{ contains(fromJSON(steps.changes.outputs.changes), 'full') }}
-    steps:
-      - id: changes
-        uses: uinaf/.github/.github/actions/changes@673c908af2bb38ca2a43758b70be756719116003 # v4.16.0
-        with:
-          filters: |
-            audit:
-              - 'Formula/**'
-              - 'Casks/**'
-            full:
-              - 'mise.toml'
-              - '.github/workflows/verify.yml'
-
-  audit:
-    needs: changes
-    if: github.event_name != 'pull_request' || needs.changes.outputs.audit == 'true' || needs.changes.outputs.full == 'true'
-    name: brew audit
+  verify:
+    # The publisher creates a candidate branch at main, then pushes the signed update.
+    if: ${{ !github.event.created }}
     runs-on: macos-26
     timeout-minutes: 20
     permissions:
@@ -57,44 +34,16 @@ jobs:
         with:
           install: false
 
-      - name: Audit changed formulae and casks
-        if: github.event_name == 'pull_request' && needs.changes.outputs.full != 'true'
+      - name: Audit formulae and casks
         env:
+          BASE_REF: ${{ github.base_ref }}
           HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
-        run: mise run audit-changed
-
-      - name: Audit complete tap
-        if: github.event_name != 'pull_request' || needs.changes.outputs.full == 'true'
-        env:
-          HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
-        run: mise run --force audit
-
-  verify:
-    if: always()
-    needs: [changes, audit]
-    runs-on: ubuntu-26.04
-    timeout-minutes: 5
-    permissions:
-      contents: read
-    steps:
-      - name: Require the selected audit to pass
-        env:
-          CHANGES_RESULT: ${{ needs.changes.result }}
-          AUDIT_RESULT: ${{ needs.audit.result }}
-          AUDIT_SELECTED: ${{ github.event_name != 'pull_request' && 'true' || needs.changes.outputs.audit }}
-          FULL_SELECTED: ${{ github.event_name != 'pull_request' && 'true' || needs.changes.outputs.full }}
-          AUDIT_EXPECTED: ${{ (github.event_name != 'pull_request' || needs.changes.outputs.audit == 'true' || needs.changes.outputs.full == 'true') && 'success' || 'skipped' }}
         run: |
-          test "$CHANGES_RESULT" = success
-          test "$AUDIT_SELECTED" = true || test "$AUDIT_SELECTED" = false
-          test "$FULL_SELECTED" = true || test "$FULL_SELECTED" = false
-          test "$AUDIT_RESULT" = "$AUDIT_EXPECTED"
-
-      - name: Check out for the scan
-        if: ${{ !cancelled() }}
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
+          if [ -n "$BASE_REF" ] && git diff --quiet "origin/$BASE_REF...HEAD" -- mise.toml .github/workflows/verify.yml; then
+            mise run audit-changed
+          else
+            mise run --force audit
+          fi
 
       - name: Scan
         if: ${{ !cancelled() }}
