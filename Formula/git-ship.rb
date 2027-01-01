@@ -1,5 +1,5 @@
 class GitShip < Formula
-  desc "Plan how a change can land on GitHub or GitLab, then watch it"
+  desc "A Plan how a change can land on GitHub or GitLab, then watch it."
   homepage "https://github.com/uinaf/git-ship"
   url "https://github.com/uinaf/git-ship/releases/download/v0.4.4/git-ship-0.4.4-macos-arm64.tar.gz"
   sha256 "9d73ea6978bb86e77250ed9db57b50f73b9dfc9edbe45bb2ff3d5bd52a817abd"
