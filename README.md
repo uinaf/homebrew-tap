@@ -1,4 +1,4 @@
-![homebrew-tap — Homebrew formulae for uinaf.](https://uinaf.dev/og/banner/homebrew-tap.png)
+![homebrew-tap — Homebrew formulae for uinaf.](assets/banner.webp)
 
 # uinaf/homebrew-tap
 
